@@ -134,8 +134,8 @@
   var UPCOMING_EXAMS = [
     { code: 'SWE216', name: 'SOFTWARE CONSTRUCTION', date: '25.12.2026 09:30', done: true },
     { code: 'SWE204', name: 'TECHNICAL REPORT WRITING', date: '29.12.2026 10:30' },
-    { code: 'MATH211', name: 'DISCRETE MATHEMATICS', date: '06.01.2027 11:00' },
-    { code: 'MATH317', name: 'NUMERICAL ANALYSIS', date: '08.01.2027 13:30' }
+    { code: 'MATH317', name: 'NUMERICAL ANALYSIS', date: '06.01.2027 11:00' }
+    { code: 'MATH211', name: 'DISCRETE MATHEMATICS', date: '08.01.2027 13:30' },
   ];
 
   function renderHomeCards() {
